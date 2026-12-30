@@ -1,5 +1,3 @@
-[Mini recvue layer 1 Technical Reference.pdf](https://github.com/user-attachments/files/37003505/Mini.recvue.layer.1.Technical.Reference.pdf)
-[READMElayer1.md](https://github.com/user-attachments/files/37003524/READMElayer1.md)
 
 # Mini Billing Platform (Layer 1) with ORM
 
